@@ -18,7 +18,7 @@
 ## Publish
 
 - [CLI Publish unstable](https://status.build.kyma-project.io/?job=nightly-main-reconciler-publish-unstable-cli)
--  TODO: Add Stable
+- [stable-kyma-cli](https://status.build.kyma-project.io/?job=stable-kyma-cli)
 
 ## Upgrade
 
