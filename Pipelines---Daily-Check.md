@@ -3,7 +3,7 @@
 ## E2E
 
 - [nightly-main-reconciler](https://status.build.kyma-project.io/?job=nightly-main-reconciler)
-- [nightly-main-reconciler-2e2](https://status.build.kyma-project.io/?job=nightly-main-reconciler-e2e)
+- [nightly-main-reconciler-e2e](https://status.build.kyma-project.io/?job=nightly-main-reconciler-e2e)
 
 ## Upgrade
 
