@@ -47,5 +47,8 @@
 ### k3d
 
 - [kyma-upgrade-k3d-kyma-to-kyma2](https://status.build.kyma-project.io/?job=kyma-upgrade-k3d-kyma-to-kyma2)
-    - 
+    - K3d Kyma1 to Kyma 2.0.
+    - Every 2 hours, between 06:00 AM and 06:59 PM, Monday through Friday.
 - [kyma-upgrade-k3d-kyma2-to-main](https://status.build.kyma-project.io/?job=kyma-upgrade-k3d-kyma2-to-main)
+    - K3d Kyma 2.0 to main branch.
+    - Every 2 hours, between 06:00 AM and 06:59 PM, Monday through Friday.
