@@ -2,12 +2,16 @@
 
 ## E2E
 
-- [nightly-main-reconciler](https://status.build.kyma-project.io/?job=nightly-main-reconciler)
+- [nightly-main-reconciler](https://status.build.kyma-project.io/?job=nightly-main-reconciler):
+    - Creates and installs reconciler from main every night.
 - [nightly-main-reconciler-e2e](https://status.build.kyma-project.io/?job=nightly-main-reconciler-e2e)
+    - Executes e2e test periodically on nightly cluster for reconciler. Need to be run after `nightly-main-reconciler`.
 
 ## Upgrade
 
 - [periodic-main-kyma-incubator-reconciler-kyma1-kyma2-upgrade](https://status.build.kyma-project.io/?job=periodic-main-kyma-incubator-reconciler-kyma1-kyma2-upgrade)
+    - Every 2 hours, between 01:00 AM and 10:59 PM, Monday through Friday.
+    - Reconciler e2e upgrade test job from kyma1 to kyma2.
 
 ## Upgrade Images
 
