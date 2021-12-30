@@ -31,7 +31,8 @@
     - TODO: Add where the binaries are pushed
 - [stable-kyma-cli](https://status.build.kyma-project.io/?job=stable-kyma-cli)
     - Publish stable CLI binaries.
-    -  After stable tag is updated.
+    - After stable tag is updated.
+    - [History logs](https://status.build.kyma-project.io/job-history/gs/kyma-prow-logs/logs/stable-kyma-cli)
 
 ## Upgrade
 
