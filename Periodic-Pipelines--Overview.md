@@ -29,6 +29,7 @@
     - Bump reconciler version used by CLI and publish the unstable CLI binaries.
     - At 12:00 AM, Monday through Friday.
     - TODO: Add where the binaries are pushed
+    - [History logs](https://status.build.kyma-project.io/job-history/gs/kyma-prow-logs/logs/nightly-main-reconciler-publish-unstable-cli)
 - [stable-kyma-cli](https://status.build.kyma-project.io/?job=stable-kyma-cli)
     - Publish stable CLI binaries.
     - After stable tag is updated.
