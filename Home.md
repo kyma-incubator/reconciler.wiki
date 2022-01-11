@@ -1,1 +1,1 @@
-[Daily Pipeline Check](https://github.com/kyma-incubator/reconciler/wiki/Pipelines---Daily-Check)
+[Daily Pipeline Check](https://github.com/kyma-incubator/reconciler/wiki/Periodic-Pipelines--Overview)
