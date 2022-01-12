@@ -37,6 +37,11 @@
 
 ## Upgrade
 
+### CLI
+- [skr-kyma-to-kyma2-upgrade-aws-dev](https://status.build.kyma-project.io/?job=skr-kyma-to-kyma2-upgrade-aws-dev)
+    - Upgrade kyma 1.x to Kyma 2.0 through kyma CLI
+    - [History logs](https://status.build.kyma-project.io/job-history/gs/kyma-prow-logs/logs/skr-kyma-to-kyma2-upgrade-aws-dev)
+
 ### Gardener
 
 - [kyma-upgrade-gardener-kyma-to-kyma2](https://status.build.kyma-project.io/?job=kyma-upgrade-gardener-kyma-to-kyma2)
